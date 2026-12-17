@@ -20,6 +20,7 @@ dev = [
 
 [tool.setuptools.packages.find]
 where = ["src"]
+include = ["fingraph_ai*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
