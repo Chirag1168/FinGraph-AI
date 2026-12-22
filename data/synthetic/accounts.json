@@ -1,0 +1,1202 @@
+[
+  {
+    "account_id": "FG-ACC-101",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-101"
+  },
+  {
+    "account_id": "FG-ACC-102",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-102"
+  },
+  {
+    "account_id": "FG-ACC-103",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-103"
+  },
+  {
+    "account_id": "FG-ACC-104",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-104"
+  },
+  {
+    "account_id": "FG-ACC-105",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-105"
+  },
+  {
+    "account_id": "FG-ACC-106",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-106"
+  },
+  {
+    "account_id": "FG-ACC-107",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-107"
+  },
+  {
+    "account_id": "FG-ACC-108",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-108"
+  },
+  {
+    "account_id": "FG-ACC-109",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-109"
+  },
+  {
+    "account_id": "FG-ACC-110",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-110"
+  },
+  {
+    "account_id": "FG-ACC-111",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-111"
+  },
+  {
+    "account_id": "FG-ACC-112",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-112"
+  },
+  {
+    "account_id": "FG-ACC-113",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-113"
+  },
+  {
+    "account_id": "FG-ACC-114",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-114"
+  },
+  {
+    "account_id": "FG-ACC-115",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-115"
+  },
+  {
+    "account_id": "FG-ACC-116",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-116"
+  },
+  {
+    "account_id": "FG-ACC-117",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-117"
+  },
+  {
+    "account_id": "FG-ACC-118",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-118"
+  },
+  {
+    "account_id": "FG-ACC-119",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-119"
+  },
+  {
+    "account_id": "FG-ACC-120",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-120"
+  },
+  {
+    "account_id": "FG-ACC-121",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-121"
+  },
+  {
+    "account_id": "FG-ACC-122",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-122"
+  },
+  {
+    "account_id": "FG-ACC-123",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-123"
+  },
+  {
+    "account_id": "FG-ACC-124",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-124"
+  },
+  {
+    "account_id": "FG-ACC-125",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-125"
+  },
+  {
+    "account_id": "FG-ACC-126",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-126"
+  },
+  {
+    "account_id": "FG-ACC-127",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-127"
+  },
+  {
+    "account_id": "FG-ACC-128",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-128"
+  },
+  {
+    "account_id": "FG-ACC-129",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-129"
+  },
+  {
+    "account_id": "FG-ACC-130",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-130"
+  },
+  {
+    "account_id": "FG-ACC-131",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-131"
+  },
+  {
+    "account_id": "FG-ACC-132",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-132"
+  },
+  {
+    "account_id": "FG-ACC-133",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-133"
+  },
+  {
+    "account_id": "FG-ACC-134",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-134"
+  },
+  {
+    "account_id": "FG-ACC-135",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-135"
+  },
+  {
+    "account_id": "FG-ACC-136",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-136"
+  },
+  {
+    "account_id": "FG-ACC-137",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-137"
+  },
+  {
+    "account_id": "FG-ACC-138",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-138"
+  },
+  {
+    "account_id": "FG-ACC-139",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-139"
+  },
+  {
+    "account_id": "FG-ACC-140",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-140"
+  },
+  {
+    "account_id": "FG-ACC-141",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-141"
+  },
+  {
+    "account_id": "FG-ACC-142",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-142"
+  },
+  {
+    "account_id": "FG-ACC-143",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-143"
+  },
+  {
+    "account_id": "FG-ACC-144",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-144"
+  },
+  {
+    "account_id": "FG-ACC-145",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-145"
+  },
+  {
+    "account_id": "FG-ACC-146",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-146"
+  },
+  {
+    "account_id": "FG-ACC-147",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-147"
+  },
+  {
+    "account_id": "FG-ACC-148",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-148"
+  },
+  {
+    "account_id": "FG-ACC-149",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-149"
+  },
+  {
+    "account_id": "FG-ACC-150",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-150"
+  },
+  {
+    "account_id": "FG-ACC-151",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-151"
+  },
+  {
+    "account_id": "FG-ACC-152",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-152"
+  },
+  {
+    "account_id": "FG-ACC-153",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-153"
+  },
+  {
+    "account_id": "FG-ACC-154",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-154"
+  },
+  {
+    "account_id": "FG-ACC-155",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-155"
+  },
+  {
+    "account_id": "FG-ACC-156",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-156"
+  },
+  {
+    "account_id": "FG-ACC-157",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-157"
+  },
+  {
+    "account_id": "FG-ACC-158",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-158"
+  },
+  {
+    "account_id": "FG-ACC-159",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-159"
+  },
+  {
+    "account_id": "FG-ACC-160",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-160"
+  },
+  {
+    "account_id": "FG-ACC-161",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-161"
+  },
+  {
+    "account_id": "FG-ACC-162",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-162"
+  },
+  {
+    "account_id": "FG-ACC-163",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-163"
+  },
+  {
+    "account_id": "FG-ACC-164",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-164"
+  },
+  {
+    "account_id": "FG-ACC-165",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-165"
+  },
+  {
+    "account_id": "FG-ACC-166",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-166"
+  },
+  {
+    "account_id": "FG-ACC-167",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-167"
+  },
+  {
+    "account_id": "FG-ACC-168",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-168"
+  },
+  {
+    "account_id": "FG-ACC-169",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-169"
+  },
+  {
+    "account_id": "FG-ACC-170",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-170"
+  },
+  {
+    "account_id": "FG-ACC-171",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-171"
+  },
+  {
+    "account_id": "FG-ACC-172",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-172"
+  },
+  {
+    "account_id": "FG-ACC-173",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-173"
+  },
+  {
+    "account_id": "FG-ACC-174",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-174"
+  },
+  {
+    "account_id": "FG-ACC-175",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-175"
+  },
+  {
+    "account_id": "FG-ACC-176",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-176"
+  },
+  {
+    "account_id": "FG-ACC-177",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-177"
+  },
+  {
+    "account_id": "FG-ACC-178",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-178"
+  },
+  {
+    "account_id": "FG-ACC-179",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-179"
+  },
+  {
+    "account_id": "FG-ACC-180",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-180"
+  },
+  {
+    "account_id": "FG-ACC-181",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-181"
+  },
+  {
+    "account_id": "FG-ACC-182",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-182"
+  },
+  {
+    "account_id": "FG-ACC-183",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-183"
+  },
+  {
+    "account_id": "FG-ACC-184",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-184"
+  },
+  {
+    "account_id": "FG-ACC-185",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-185"
+  },
+  {
+    "account_id": "FG-ACC-186",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-186"
+  },
+  {
+    "account_id": "FG-ACC-187",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-187"
+  },
+  {
+    "account_id": "FG-ACC-188",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-188"
+  },
+  {
+    "account_id": "FG-ACC-189",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-189"
+  },
+  {
+    "account_id": "FG-ACC-190",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-190"
+  },
+  {
+    "account_id": "FG-ACC-191",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-191"
+  },
+  {
+    "account_id": "FG-ACC-192",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-192"
+  },
+  {
+    "account_id": "FG-ACC-193",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-193"
+  },
+  {
+    "account_id": "FG-ACC-194",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-194"
+  },
+  {
+    "account_id": "FG-ACC-195",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-195"
+  },
+  {
+    "account_id": "FG-ACC-196",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-196"
+  },
+  {
+    "account_id": "FG-ACC-197",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-197"
+  },
+  {
+    "account_id": "FG-ACC-198",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-198"
+  },
+  {
+    "account_id": "FG-ACC-199",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-199"
+  },
+  {
+    "account_id": "FG-ACC-200",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-200"
+  },
+  {
+    "account_id": "FG-ACC-201",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-101"
+  },
+  {
+    "account_id": "FG-ACC-202",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-102"
+  },
+  {
+    "account_id": "FG-ACC-203",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-103"
+  },
+  {
+    "account_id": "FG-ACC-204",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-104"
+  },
+  {
+    "account_id": "FG-ACC-205",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-105"
+  },
+  {
+    "account_id": "FG-ACC-206",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-106"
+  },
+  {
+    "account_id": "FG-ACC-207",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-107"
+  },
+  {
+    "account_id": "FG-ACC-208",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-108"
+  },
+  {
+    "account_id": "FG-ACC-209",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-109"
+  },
+  {
+    "account_id": "FG-ACC-210",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-110"
+  },
+  {
+    "account_id": "FG-ACC-211",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-111"
+  },
+  {
+    "account_id": "FG-ACC-212",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-112"
+  },
+  {
+    "account_id": "FG-ACC-213",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-113"
+  },
+  {
+    "account_id": "FG-ACC-214",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-114"
+  },
+  {
+    "account_id": "FG-ACC-215",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-115"
+  },
+  {
+    "account_id": "FG-ACC-216",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-116"
+  },
+  {
+    "account_id": "FG-ACC-217",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-117"
+  },
+  {
+    "account_id": "FG-ACC-218",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-118"
+  },
+  {
+    "account_id": "FG-ACC-219",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-119"
+  },
+  {
+    "account_id": "FG-ACC-220",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-120"
+  },
+  {
+    "account_id": "FG-ACC-221",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-121"
+  },
+  {
+    "account_id": "FG-ACC-222",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-122"
+  },
+  {
+    "account_id": "FG-ACC-223",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-123"
+  },
+  {
+    "account_id": "FG-ACC-224",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-124"
+  },
+  {
+    "account_id": "FG-ACC-225",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-125"
+  },
+  {
+    "account_id": "FG-ACC-226",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-126"
+  },
+  {
+    "account_id": "FG-ACC-227",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-127"
+  },
+  {
+    "account_id": "FG-ACC-228",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-128"
+  },
+  {
+    "account_id": "FG-ACC-229",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-129"
+  },
+  {
+    "account_id": "FG-ACC-230",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-130"
+  },
+  {
+    "account_id": "FG-ACC-231",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-131"
+  },
+  {
+    "account_id": "FG-ACC-232",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-132"
+  },
+  {
+    "account_id": "FG-ACC-233",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-133"
+  },
+  {
+    "account_id": "FG-ACC-234",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-134"
+  },
+  {
+    "account_id": "FG-ACC-235",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-135"
+  },
+  {
+    "account_id": "FG-ACC-236",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-136"
+  },
+  {
+    "account_id": "FG-ACC-237",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-137"
+  },
+  {
+    "account_id": "FG-ACC-238",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-138"
+  },
+  {
+    "account_id": "FG-ACC-239",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-139"
+  },
+  {
+    "account_id": "FG-ACC-240",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-140"
+  },
+  {
+    "account_id": "FG-ACC-241",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-141"
+  },
+  {
+    "account_id": "FG-ACC-242",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-142"
+  },
+  {
+    "account_id": "FG-ACC-243",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-143"
+  },
+  {
+    "account_id": "FG-ACC-244",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-144"
+  },
+  {
+    "account_id": "FG-ACC-245",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-145"
+  },
+  {
+    "account_id": "FG-ACC-246",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-146"
+  },
+  {
+    "account_id": "FG-ACC-247",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 29950.75,
+    "customer_id": "FG-CUST-147"
+  },
+  {
+    "account_id": "FG-ACC-248",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "ACTIVE",
+    "balance": 35000.5,
+    "customer_id": "FG-CUST-148"
+  },
+  {
+    "account_id": "FG-ACC-249",
+    "account_type": "SAVINGS",
+    "currency": "INR",
+    "status": "INACTIVE",
+    "balance": 125000.5,
+    "customer_id": "FG-CUST-149"
+  },
+  {
+    "account_id": "FG-ACC-250",
+    "account_type": "CURRENT",
+    "currency": "INR",
+    "status": "FROZEN",
+    "balance": 9800.0,
+    "customer_id": "FG-CUST-150"
+  }
+]

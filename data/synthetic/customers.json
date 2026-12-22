@@ -1,0 +1,702 @@
+[
+  {
+    "customer_id": "FG-CUST-101",
+    "name": "Arjun Mehta",
+    "date_of_birth": "1992-04-15",
+    "risk_category": "LOW",
+    "created_at": "2026-01-10T09:00:00"
+  },
+  {
+    "customer_id": "FG-CUST-102",
+    "name": "Sneha Kapoor",
+    "date_of_birth": "1988-08-22",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-11T10:30:00"
+  },
+  {
+    "customer_id": "FG-CUST-103",
+    "name": "Rahul Verma",
+    "date_of_birth": "1995-12-03",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-12T11:15:00"
+  },
+  {
+    "customer_id": "FG-CUST-104",
+    "name": "Priya Sharma",
+    "date_of_birth": "1990-06-18",
+    "risk_category": "LOW",
+    "created_at": "2026-01-13T14:00:00"
+  },
+  {
+    "customer_id": "FG-CUST-105",
+    "name": "Vikram Singh",
+    "date_of_birth": "1985-02-27",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-14T16:45:00"
+  },
+  {
+    "customer_id": "FG-CUST-106",
+    "name": "Aarav Nair",
+    "date_of_birth": "1993-03-09",
+    "risk_category": "LOW",
+    "created_at": "2026-01-15T09:10:00"
+  },
+  {
+    "customer_id": "FG-CUST-107",
+    "name": "Diya Iyer",
+    "date_of_birth": "1997-11-21",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-15T10:25:00"
+  },
+  {
+    "customer_id": "FG-CUST-108",
+    "name": "Kabir Malhotra",
+    "date_of_birth": "1987-06-14",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-15T11:40:00"
+  },
+  {
+    "customer_id": "FG-CUST-109",
+    "name": "Ananya Reddy",
+    "date_of_birth": "1999-02-28",
+    "risk_category": "LOW",
+    "created_at": "2026-01-16T08:55:00"
+  },
+  {
+    "customer_id": "FG-CUST-110",
+    "name": "Rohan Deshmukh",
+    "date_of_birth": "1984-09-17",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-16T12:15:00"
+  },
+  {
+    "customer_id": "FG-CUST-111",
+    "name": "Meera Joshi",
+    "date_of_birth": "1991-05-06",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-16T14:35:00"
+  },
+  {
+    "customer_id": "FG-CUST-112",
+    "name": "Aditya Rao",
+    "date_of_birth": "1995-12-12",
+    "risk_category": "LOW",
+    "created_at": "2026-01-17T09:20:00"
+  },
+  {
+    "customer_id": "FG-CUST-113",
+    "name": "Ishita Banerjee",
+    "date_of_birth": "1989-07-25",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-17T11:05:00"
+  },
+  {
+    "customer_id": "FG-CUST-114",
+    "name": "Dev Patel",
+    "date_of_birth": "2000-01-19",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-17T15:50:00"
+  },
+  {
+    "customer_id": "FG-CUST-115",
+    "name": "Nisha Menon",
+    "date_of_birth": "1986-10-03",
+    "risk_category": "LOW",
+    "created_at": "2026-01-18T10:10:00"
+  },
+  {
+    "customer_id": "FG-CUST-116",
+    "name": "Siddharth Gupta",
+    "date_of_birth": "1992-04-30",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-18T13:25:00"
+  },
+  {
+    "customer_id": "FG-CUST-117",
+    "name": "Kavya Srinivasan",
+    "date_of_birth": "1996-08-08",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-18T16:40:00"
+  },
+  {
+    "customer_id": "FG-CUST-118",
+    "name": "Arnav Chatterjee",
+    "date_of_birth": "1988-02-16",
+    "risk_category": "LOW",
+    "created_at": "2026-01-19T09:45:00"
+  },
+  {
+    "customer_id": "FG-CUST-119",
+    "name": "Tanvi Kulkarni",
+    "date_of_birth": "1994-11-04",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-19T12:30:00"
+  },
+  {
+    "customer_id": "FG-CUST-120",
+    "name": "Yash Bhat",
+    "date_of_birth": "1990-01-27",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-19T15:15:00"
+  },
+  {
+    "customer_id": "FG-CUST-121",
+    "name": "Riya Das",
+    "date_of_birth": "1998-06-13",
+    "risk_category": "LOW",
+    "created_at": "2026-01-20T08:35:00"
+  },
+  {
+    "customer_id": "FG-CUST-122",
+    "name": "Neel Shah",
+    "date_of_birth": "1985-03-22",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-20T11:20:00"
+  },
+  {
+    "customer_id": "FG-CUST-123",
+    "name": "Saanvi Aggarwal",
+    "date_of_birth": "1993-09-10",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-20T14:05:00"
+  },
+  {
+    "customer_id": "FG-CUST-124",
+    "name": "Vihaan Mukherjee",
+    "date_of_birth": "1997-05-26",
+    "risk_category": "LOW",
+    "created_at": "2026-01-21T09:50:00"
+  },
+  {
+    "customer_id": "FG-CUST-125",
+    "name": "Pallavi Jain",
+    "date_of_birth": "1988-12-18",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-21T13:10:00"
+  },
+  {
+    "customer_id": "FG-CUST-126",
+    "name": "Dhruv Khandelwal",
+    "date_of_birth": "1991-07-07",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-21T16:25:00"
+  },
+  {
+    "customer_id": "FG-CUST-127",
+    "name": "Aditi Ghosh",
+    "date_of_birth": "1996-02-20",
+    "risk_category": "LOW",
+    "created_at": "2026-01-22T10:00:00"
+  },
+  {
+    "customer_id": "FG-CUST-128",
+    "name": "Manav Trivedi",
+    "date_of_birth": "1983-10-31",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-22T12:45:00"
+  },
+  {
+    "customer_id": "FG-CUST-129",
+    "name": "Shruti Pandey",
+    "date_of_birth": "1994-04-11",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-22T15:30:00"
+  },
+  {
+    "customer_id": "FG-CUST-130",
+    "name": "Harshvardhan Sethi",
+    "date_of_birth": "1989-08-23",
+    "risk_category": "LOW",
+    "created_at": "2026-01-23T09:15:00"
+  },
+  {
+    "customer_id": "FG-CUST-131",
+    "name": "Lavanya Krishnan",
+    "date_of_birth": "1999-01-05",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-23T11:55:00"
+  },
+  {
+    "customer_id": "FG-CUST-132",
+    "name": "Kunal Bansal",
+    "date_of_birth": "1986-06-29",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-23T14:40:00"
+  },
+  {
+    "customer_id": "FG-CUST-133",
+    "name": "Tara D'Souza",
+    "date_of_birth": "1995-03-15",
+    "risk_category": "LOW",
+    "created_at": "2026-01-24T10:20:00"
+  },
+  {
+    "customer_id": "FG-CUST-134",
+    "name": "Omkar Pawar",
+    "date_of_birth": "1990-12-09",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-24T13:05:00"
+  },
+  {
+    "customer_id": "FG-CUST-135",
+    "name": "Nandini Bhattacharya",
+    "date_of_birth": "1987-05-17",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-24T16:50:00"
+  },
+  {
+    "customer_id": "FG-CUST-136",
+    "name": "Raghav Arora",
+    "date_of_birth": "1998-09-02",
+    "risk_category": "LOW",
+    "created_at": "2026-01-25T08:45:00"
+  },
+  {
+    "customer_id": "FG-CUST-137",
+    "name": "Saumya Saxena",
+    "date_of_birth": "1992-01-24",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-25T11:30:00"
+  },
+  {
+    "customer_id": "FG-CUST-138",
+    "name": "Ishan Chopra",
+    "date_of_birth": "1985-07-19",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-25T14:15:00"
+  },
+  {
+    "customer_id": "FG-CUST-139",
+    "name": "Radhika Tiwari",
+    "date_of_birth": "1994-10-28",
+    "risk_category": "LOW",
+    "created_at": "2026-01-26T09:35:00"
+  },
+  {
+    "customer_id": "FG-CUST-140",
+    "name": "Vedant Vora",
+    "date_of_birth": "1997-03-12",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-26T12:20:00"
+  },
+  {
+    "customer_id": "FG-CUST-141",
+    "name": "Shreya Nayak",
+    "date_of_birth": "1989-11-30",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-26T15:05:00"
+  },
+  {
+    "customer_id": "FG-CUST-142",
+    "name": "Parth Mishra",
+    "date_of_birth": "1996-06-21",
+    "risk_category": "LOW",
+    "created_at": "2026-01-27T10:25:00"
+  },
+  {
+    "customer_id": "FG-CUST-143",
+    "name": "Avni Khanna",
+    "date_of_birth": "1991-02-14",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-27T13:10:00"
+  },
+  {
+    "customer_id": "FG-CUST-144",
+    "name": "Ayaan Qureshi",
+    "date_of_birth": "1987-09-08",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-27T15:55:00"
+  },
+  {
+    "customer_id": "FG-CUST-145",
+    "name": "Jhanvi Shetty",
+    "date_of_birth": "1999-04-03",
+    "risk_category": "LOW",
+    "created_at": "2026-01-28T09:05:00"
+  },
+  {
+    "customer_id": "FG-CUST-146",
+    "name": "Atharv Rana",
+    "date_of_birth": "1993-08-16",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-28T11:50:00"
+  },
+  {
+    "customer_id": "FG-CUST-147",
+    "name": "Myra Sen",
+    "date_of_birth": "1986-01-11",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-28T14:35:00"
+  },
+  {
+    "customer_id": "FG-CUST-148",
+    "name": "Reyansh Goel",
+    "date_of_birth": "1995-10-25",
+    "risk_category": "LOW",
+    "created_at": "2026-01-29T10:15:00"
+  },
+  {
+    "customer_id": "FG-CUST-149",
+    "name": "Zoya Siddiqui",
+    "date_of_birth": "1990-05-20",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-29T13:00:00"
+  },
+  {
+    "customer_id": "FG-CUST-150",
+    "name": "Samarth Jadhav",
+    "date_of_birth": "1984-12-02",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-29T15:45:00"
+  },
+  {
+    "customer_id": "FG-CUST-151",
+    "name": "Esha Kaul",
+    "date_of_birth": "1998-07-29",
+    "risk_category": "LOW",
+    "created_at": "2026-01-30T09:25:00"
+  },
+  {
+    "customer_id": "FG-CUST-152",
+    "name": "Lakshya Kapoor",
+    "date_of_birth": "1992-03-18",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-30T12:10:00"
+  },
+  {
+    "customer_id": "FG-CUST-153",
+    "name": "Mahika Mathur",
+    "date_of_birth": "1988-09-13",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-30T14:55:00"
+  },
+  {
+    "customer_id": "FG-CUST-154",
+    "name": "Pranav Salvi",
+    "date_of_birth": "1996-01-31",
+    "risk_category": "LOW",
+    "created_at": "2026-01-31T10:35:00"
+  },
+  {
+    "customer_id": "FG-CUST-155",
+    "name": "Navya Sinha",
+    "date_of_birth": "1991-06-07",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-01-31T13:20:00"
+  },
+  {
+    "customer_id": "FG-CUST-156",
+    "name": "Advait Dubey",
+    "date_of_birth": "1985-11-22",
+    "risk_category": "HIGH",
+    "created_at": "2026-01-31T16:05:00"
+  },
+  {
+    "customer_id": "FG-CUST-157",
+    "name": "Rhea Gandhi",
+    "date_of_birth": "1997-08-04",
+    "risk_category": "LOW",
+    "created_at": "2026-02-01T09:40:00"
+  },
+  {
+    "customer_id": "FG-CUST-158",
+    "name": "Shaurya Puri",
+    "date_of_birth": "1989-04-26",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-01T12:25:00"
+  },
+  {
+    "customer_id": "FG-CUST-159",
+    "name": "Kiara Dutta",
+    "date_of_birth": "1994-12-15",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-01T15:10:00"
+  },
+  {
+    "customer_id": "FG-CUST-160",
+    "name": "Samar Ahluwalia",
+    "date_of_birth": "1987-02-09",
+    "risk_category": "LOW",
+    "created_at": "2026-02-02T10:50:00"
+  },
+  {
+    "customer_id": "FG-CUST-161",
+    "name": "Sia Roy",
+    "date_of_birth": "1999-10-01",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-02T13:35:00"
+  },
+  {
+    "customer_id": "FG-CUST-162",
+    "name": "Ved Kumar",
+    "date_of_birth": "1992-07-23",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-02T16:20:00"
+  },
+  {
+    "customer_id": "FG-CUST-163",
+    "name": "Aisha Fernandes",
+    "date_of_birth": "1986-03-05",
+    "risk_category": "LOW",
+    "created_at": "2026-02-03T09:30:00"
+  },
+  {
+    "customer_id": "FG-CUST-164",
+    "name": "Aryan Chauhan",
+    "date_of_birth": "1995-01-17",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-03T12:15:00"
+  },
+  {
+    "customer_id": "FG-CUST-165",
+    "name": "Mira Bhargava",
+    "date_of_birth": "1990-08-27",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-03T15:00:00"
+  },
+  {
+    "customer_id": "FG-CUST-166",
+    "name": "Vivaan Walia",
+    "date_of_birth": "1997-04-14",
+    "risk_category": "LOW",
+    "created_at": "2026-02-04T10:40:00"
+  },
+  {
+    "customer_id": "FG-CUST-167",
+    "name": "Inaya Karim",
+    "date_of_birth": "1993-12-06",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-04T13:25:00"
+  },
+  {
+    "customer_id": "FG-CUST-168",
+    "name": "Neil Abraham",
+    "date_of_birth": "1988-05-28",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-04T16:10:00"
+  },
+  {
+    "customer_id": "FG-CUST-169",
+    "name": "Anika Varma",
+    "date_of_birth": "1999-09-19",
+    "risk_category": "LOW",
+    "created_at": "2026-02-05T09:20:00"
+  },
+  {
+    "customer_id": "FG-CUST-170",
+    "name": "Krish Bedi",
+    "date_of_birth": "1985-02-11",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-05T12:05:00"
+  },
+  {
+    "customer_id": "FG-CUST-171",
+    "name": "Tanya Lamba",
+    "date_of_birth": "1994-06-24",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-05T14:50:00"
+  },
+  {
+    "customer_id": "FG-CUST-172",
+    "name": "Veer Kohli",
+    "date_of_birth": "1991-11-09",
+    "risk_category": "LOW",
+    "created_at": "2026-02-06T10:30:00"
+  },
+  {
+    "customer_id": "FG-CUST-173",
+    "name": "Sara Bose",
+    "date_of_birth": "1987-07-02",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-06T13:15:00"
+  },
+  {
+    "customer_id": "FG-CUST-174",
+    "name": "Arin Kaur",
+    "date_of_birth": "1996-03-26",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-06T16:00:00"
+  },
+  {
+    "customer_id": "FG-CUST-175",
+    "name": "Chandni Raina",
+    "date_of_birth": "1990-10-18",
+    "risk_category": "LOW",
+    "created_at": "2026-02-07T09:45:00"
+  },
+  {
+    "customer_id": "FG-CUST-176",
+    "name": "Nirav Thakur",
+    "date_of_birth": "1984-05-13",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-07T12:30:00"
+  },
+  {
+    "customer_id": "FG-CUST-177",
+    "name": "Ira Dhingra",
+    "date_of_birth": "1998-12-22",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-07T15:15:00"
+  },
+  {
+    "customer_id": "FG-CUST-178",
+    "name": "Agastya Suri",
+    "date_of_birth": "1993-02-07",
+    "risk_category": "LOW",
+    "created_at": "2026-02-08T10:55:00"
+  },
+  {
+    "customer_id": "FG-CUST-179",
+    "name": "Arohi Anand",
+    "date_of_birth": "1988-08-30",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-08T13:40:00"
+  },
+  {
+    "customer_id": "FG-CUST-180",
+    "name": "Tejas Gill",
+    "date_of_birth": "1995-04-21",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-08T16:25:00"
+  },
+  {
+    "customer_id": "FG-CUST-181",
+    "name": "Madhavi Hegde",
+    "date_of_birth": "1989-01-12",
+    "risk_category": "LOW",
+    "created_at": "2026-02-09T09:35:00"
+  },
+  {
+    "customer_id": "FG-CUST-182",
+    "name": "Rudra Batra",
+    "date_of_birth": "1997-09-25",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-09T12:20:00"
+  },
+  {
+    "customer_id": "FG-CUST-183",
+    "name": "Vanya Shankar",
+    "date_of_birth": "1992-05-10",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-09T15:05:00"
+  },
+  {
+    "customer_id": "FG-CUST-184",
+    "name": "Amanjeet Brar",
+    "date_of_birth": "1986-11-03",
+    "risk_category": "LOW",
+    "created_at": "2026-02-10T10:45:00"
+  },
+  {
+    "customer_id": "FG-CUST-185",
+    "name": "Trisha Mallya",
+    "date_of_birth": "1999-06-16",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-10T13:30:00"
+  },
+  {
+    "customer_id": "FG-CUST-186",
+    "name": "Keshav Ojha",
+    "date_of_birth": "1991-03-29",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-10T16:15:00"
+  },
+  {
+    "customer_id": "FG-CUST-187",
+    "name": "Naina Pillai",
+    "date_of_birth": "1985-08-14",
+    "risk_category": "LOW",
+    "created_at": "2026-02-11T09:25:00"
+  },
+  {
+    "customer_id": "FG-CUST-188",
+    "name": "Prisha Pande",
+    "date_of_birth": "1996-12-27",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-11T12:10:00"
+  },
+  {
+    "customer_id": "FG-CUST-189",
+    "name": "Abhimanyu Singh",
+    "date_of_birth": "1988-04-05",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-11T14:55:00"
+  },
+  {
+    "customer_id": "FG-CUST-190",
+    "name": "Samaira Chandra",
+    "date_of_birth": "1994-09-20",
+    "risk_category": "LOW",
+    "created_at": "2026-02-12T10:35:00"
+  },
+  {
+    "customer_id": "FG-CUST-191",
+    "name": "Vivaan Handa",
+    "date_of_birth": "1990-02-23",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-12T13:20:00"
+  },
+  {
+    "customer_id": "FG-CUST-192",
+    "name": "Ritika Nagpal",
+    "date_of_birth": "1987-10-11",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-12T16:05:00"
+  },
+  {
+    "customer_id": "FG-CUST-193",
+    "name": "Moksh Sehgal",
+    "date_of_birth": "1998-05-18",
+    "risk_category": "LOW",
+    "created_at": "2026-02-13T09:50:00"
+  },
+  {
+    "customer_id": "FG-CUST-194",
+    "name": "Amaira Khurana",
+    "date_of_birth": "1993-01-30",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-13T12:35:00"
+  },
+  {
+    "customer_id": "FG-CUST-195",
+    "name": "Hriday Prasad",
+    "date_of_birth": "1985-06-24",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-13T15:20:00"
+  },
+  {
+    "customer_id": "FG-CUST-196",
+    "name": "Aarohi Rathi",
+    "date_of_birth": "1997-11-13",
+    "risk_category": "LOW",
+    "created_at": "2026-02-14T10:00:00"
+  },
+  {
+    "customer_id": "FG-CUST-197",
+    "name": "Darsh Vyas",
+    "date_of_birth": "1991-07-31",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-14T12:45:00"
+  },
+  {
+    "customer_id": "FG-CUST-198",
+    "name": "Siya Goyal",
+    "date_of_birth": "1989-03-22",
+    "risk_category": "HIGH",
+    "created_at": "2026-02-14T15:30:00"
+  },
+  {
+    "customer_id": "FG-CUST-199",
+    "name": "Rehan Mirza",
+    "date_of_birth": "1996-08-09",
+    "risk_category": "LOW",
+    "created_at": "2026-02-15T11:10:00"
+  },
+  {
+    "customer_id": "FG-CUST-200",
+    "name": "Kashvi Bajaj",
+    "date_of_birth": "1994-12-01",
+    "risk_category": "MEDIUM",
+    "created_at": "2026-02-15T14:40:00"
+  }
+]

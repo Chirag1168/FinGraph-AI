@@ -1,0 +1,182 @@
+[
+  {
+    "merchant_id": "FG-MER-101",
+    "name": "Bharat Bazaar Online",
+    "category": "E_COMMERCE",
+    "location": "Bengaluru"
+  },
+  {
+    "merchant_id": "FG-MER-102",
+    "name": "Masala Dabba",
+    "category": "FOOD",
+    "location": "Mumbai"
+  },
+  {
+    "merchant_id": "FG-MER-103",
+    "name": "Namma Travel Hub",
+    "category": "TRAVEL",
+    "location": "Chennai"
+  },
+  {
+    "merchant_id": "FG-MER-104",
+    "name": "FreshHaath Grocery",
+    "category": "GROCERY",
+    "location": "Pune"
+  },
+  {
+    "merchant_id": "FG-MER-105",
+    "name": "Sagar Fuel Point",
+    "category": "FUEL",
+    "location": "Ahmedabad"
+  },
+  {
+    "merchant_id": "FG-MER-106",
+    "name": "Rangmanch Cinema",
+    "category": "ENTERTAINMENT",
+    "location": "Jaipur"
+  },
+  {
+    "merchant_id": "FG-MER-107",
+    "name": "Ujala Utilities",
+    "category": "UTILITIES",
+    "location": "Hyderabad"
+  },
+  {
+    "merchant_id": "FG-MER-108",
+    "name": "DesiCart Market",
+    "category": "E_COMMERCE",
+    "location": "Delhi"
+  },
+  {
+    "merchant_id": "FG-MER-109",
+    "name": "Chai & Chaat Corner",
+    "category": "FOOD",
+    "location": "Kolkata"
+  },
+  {
+    "merchant_id": "FG-MER-110",
+    "name": "Safar Yatri Services",
+    "category": "TRAVEL",
+    "location": "Lucknow"
+  },
+  {
+    "merchant_id": "FG-MER-111",
+    "name": "Annapurna Daily Store",
+    "category": "GROCERY",
+    "location": "Indore"
+  },
+  {
+    "merchant_id": "FG-MER-112",
+    "name": "Vayu Petrol Station",
+    "category": "FUEL",
+    "location": "Coimbatore"
+  },
+  {
+    "merchant_id": "FG-MER-113",
+    "name": "KalaKriti Entertainment",
+    "category": "ENTERTAINMENT",
+    "location": "Chandigarh"
+  },
+  {
+    "merchant_id": "FG-MER-114",
+    "name": "Nadi Water & Power",
+    "category": "UTILITIES",
+    "location": "Surat"
+  },
+  {
+    "merchant_id": "FG-MER-115",
+    "name": "Aapka Online Mall",
+    "category": "E_COMMERCE",
+    "location": "Nagpur"
+  },
+  {
+    "merchant_id": "FG-MER-116",
+    "name": "Ghar Ka Swad",
+    "category": "FOOD",
+    "location": "Bhopal"
+  },
+  {
+    "merchant_id": "FG-MER-117",
+    "name": "Panchhi Tours",
+    "category": "TRAVEL",
+    "location": "Goa"
+  },
+  {
+    "merchant_id": "FG-MER-118",
+    "name": "Hariyali Fresh Mart",
+    "category": "GROCERY",
+    "location": "Visakhapatnam"
+  },
+  {
+    "merchant_id": "FG-MER-119",
+    "name": "Trishul Fuel Centre",
+    "category": "FUEL",
+    "location": "Kanpur"
+  },
+  {
+    "merchant_id": "FG-MER-120",
+    "name": "Taal Tarang Arena",
+    "category": "ENTERTAINMENT",
+    "location": "Vadodara"
+  },
+  {
+    "merchant_id": "FG-MER-121",
+    "name": "Shakti Energy Services",
+    "category": "UTILITIES",
+    "location": "Patna"
+  },
+  {
+    "merchant_id": "FG-MER-122",
+    "name": "IndianRoots Digital",
+    "category": "E_COMMERCE",
+    "location": "Mysuru"
+  },
+  {
+    "merchant_id": "FG-MER-123",
+    "name": "DumPukht Kitchen",
+    "category": "FOOD",
+    "location": "Hyderabad"
+  },
+  {
+    "merchant_id": "FG-MER-124",
+    "name": "Suhana Rail & Road",
+    "category": "TRAVEL",
+    "location": "Jodhpur"
+  },
+  {
+    "merchant_id": "FG-MER-125",
+    "name": "Kisan Sabzi Bazaar",
+    "category": "GROCERY",
+    "location": "Nashik"
+  },
+  {
+    "merchant_id": "FG-MER-126",
+    "name": "Agnikund Auto Fuel",
+    "category": "FUEL",
+    "location": "Raipur"
+  },
+  {
+    "merchant_id": "FG-MER-127",
+    "name": "Manoranjan Playhouse",
+    "category": "ENTERTAINMENT",
+    "location": "Guwahati"
+  },
+  {
+    "merchant_id": "FG-MER-128",
+    "name": "Jeevan City Utilities",
+    "category": "UTILITIES",
+    "location": "Thiruvananthapuram"
+  },
+  {
+    "merchant_id": "FG-MER-129",
+    "name": "Nayi Duniya Shop",
+    "category": "E_COMMERCE",
+    "location": "Dehradun"
+  },
+  {
+    "merchant_id": "FG-MER-130",
+    "name": "Gharana Food Express",
+    "category": "FOOD",
+    "location": "Amritsar"
+  }
+]

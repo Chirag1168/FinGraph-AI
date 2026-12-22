@@ -1,0 +1,542 @@
+[
+  {
+    "loan_id": "FG-LOAN-101",
+    "loan_type": "PERSONAL",
+    "principal_amount": 150000,
+    "currency": "INR",
+    "interest_rate": 10.5,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-101"
+  },
+  {
+    "loan_id": "FG-LOAN-102",
+    "loan_type": "HOME",
+    "principal_amount": 5000000,
+    "currency": "INR",
+    "interest_rate": 9.1,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-108"
+  },
+  {
+    "loan_id": "FG-LOAN-103",
+    "loan_type": "VEHICLE",
+    "principal_amount": 650000,
+    "currency": "INR",
+    "interest_rate": 11.25,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-115"
+  },
+  {
+    "loan_id": "FG-LOAN-104",
+    "loan_type": "EDUCATION",
+    "principal_amount": 1500000,
+    "currency": "INR",
+    "interest_rate": 9.0,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-122"
+  },
+  {
+    "loan_id": "FG-LOAN-105",
+    "loan_type": "BUSINESS",
+    "principal_amount": 1800000,
+    "currency": "INR",
+    "interest_rate": 14.5,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-129"
+  },
+  {
+    "loan_id": "FG-LOAN-106",
+    "loan_type": "PERSONAL",
+    "principal_amount": 150000,
+    "currency": "INR",
+    "interest_rate": 10.5,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-136"
+  },
+  {
+    "loan_id": "FG-LOAN-107",
+    "loan_type": "HOME",
+    "principal_amount": 5000000,
+    "currency": "INR",
+    "interest_rate": 9.1,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-143"
+  },
+  {
+    "loan_id": "FG-LOAN-108",
+    "loan_type": "VEHICLE",
+    "principal_amount": 650000,
+    "currency": "INR",
+    "interest_rate": 11.25,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-150"
+  },
+  {
+    "loan_id": "FG-LOAN-109",
+    "loan_type": "EDUCATION",
+    "principal_amount": 1500000,
+    "currency": "INR",
+    "interest_rate": 9.0,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-157"
+  },
+  {
+    "loan_id": "FG-LOAN-110",
+    "loan_type": "BUSINESS",
+    "principal_amount": 1800000,
+    "currency": "INR",
+    "interest_rate": 14.5,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-164"
+  },
+  {
+    "loan_id": "FG-LOAN-111",
+    "loan_type": "PERSONAL",
+    "principal_amount": 150000,
+    "currency": "INR",
+    "interest_rate": 10.5,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-171"
+  },
+  {
+    "loan_id": "FG-LOAN-112",
+    "loan_type": "HOME",
+    "principal_amount": 5000000,
+    "currency": "INR",
+    "interest_rate": 9.1,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-178"
+  },
+  {
+    "loan_id": "FG-LOAN-113",
+    "loan_type": "VEHICLE",
+    "principal_amount": 650000,
+    "currency": "INR",
+    "interest_rate": 11.25,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-185"
+  },
+  {
+    "loan_id": "FG-LOAN-114",
+    "loan_type": "EDUCATION",
+    "principal_amount": 1500000,
+    "currency": "INR",
+    "interest_rate": 9.0,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-192"
+  },
+  {
+    "loan_id": "FG-LOAN-115",
+    "loan_type": "BUSINESS",
+    "principal_amount": 1800000,
+    "currency": "INR",
+    "interest_rate": 14.5,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-199"
+  },
+  {
+    "loan_id": "FG-LOAN-116",
+    "loan_type": "PERSONAL",
+    "principal_amount": 150000,
+    "currency": "INR",
+    "interest_rate": 10.5,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-106"
+  },
+  {
+    "loan_id": "FG-LOAN-117",
+    "loan_type": "HOME",
+    "principal_amount": 5000000,
+    "currency": "INR",
+    "interest_rate": 9.1,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-113"
+  },
+  {
+    "loan_id": "FG-LOAN-118",
+    "loan_type": "VEHICLE",
+    "principal_amount": 650000,
+    "currency": "INR",
+    "interest_rate": 11.25,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-120"
+  },
+  {
+    "loan_id": "FG-LOAN-119",
+    "loan_type": "EDUCATION",
+    "principal_amount": 1500000,
+    "currency": "INR",
+    "interest_rate": 9.0,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-127"
+  },
+  {
+    "loan_id": "FG-LOAN-120",
+    "loan_type": "BUSINESS",
+    "principal_amount": 1800000,
+    "currency": "INR",
+    "interest_rate": 14.5,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-134"
+  },
+  {
+    "loan_id": "FG-LOAN-121",
+    "loan_type": "PERSONAL",
+    "principal_amount": 150000,
+    "currency": "INR",
+    "interest_rate": 10.5,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-141"
+  },
+  {
+    "loan_id": "FG-LOAN-122",
+    "loan_type": "HOME",
+    "principal_amount": 5000000,
+    "currency": "INR",
+    "interest_rate": 9.1,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-148"
+  },
+  {
+    "loan_id": "FG-LOAN-123",
+    "loan_type": "VEHICLE",
+    "principal_amount": 650000,
+    "currency": "INR",
+    "interest_rate": 11.25,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-155"
+  },
+  {
+    "loan_id": "FG-LOAN-124",
+    "loan_type": "EDUCATION",
+    "principal_amount": 1500000,
+    "currency": "INR",
+    "interest_rate": 9.0,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-162"
+  },
+  {
+    "loan_id": "FG-LOAN-125",
+    "loan_type": "BUSINESS",
+    "principal_amount": 1800000,
+    "currency": "INR",
+    "interest_rate": 14.5,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-169"
+  },
+  {
+    "loan_id": "FG-LOAN-126",
+    "loan_type": "PERSONAL",
+    "principal_amount": 150000,
+    "currency": "INR",
+    "interest_rate": 10.5,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-176"
+  },
+  {
+    "loan_id": "FG-LOAN-127",
+    "loan_type": "HOME",
+    "principal_amount": 5000000,
+    "currency": "INR",
+    "interest_rate": 9.1,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-183"
+  },
+  {
+    "loan_id": "FG-LOAN-128",
+    "loan_type": "VEHICLE",
+    "principal_amount": 650000,
+    "currency": "INR",
+    "interest_rate": 11.25,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-190"
+  },
+  {
+    "loan_id": "FG-LOAN-129",
+    "loan_type": "EDUCATION",
+    "principal_amount": 1500000,
+    "currency": "INR",
+    "interest_rate": 9.0,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-197"
+  },
+  {
+    "loan_id": "FG-LOAN-130",
+    "loan_type": "BUSINESS",
+    "principal_amount": 1800000,
+    "currency": "INR",
+    "interest_rate": 14.5,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-104"
+  },
+  {
+    "loan_id": "FG-LOAN-131",
+    "loan_type": "PERSONAL",
+    "principal_amount": 150000,
+    "currency": "INR",
+    "interest_rate": 10.5,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-111"
+  },
+  {
+    "loan_id": "FG-LOAN-132",
+    "loan_type": "HOME",
+    "principal_amount": 5000000,
+    "currency": "INR",
+    "interest_rate": 9.1,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-118"
+  },
+  {
+    "loan_id": "FG-LOAN-133",
+    "loan_type": "VEHICLE",
+    "principal_amount": 650000,
+    "currency": "INR",
+    "interest_rate": 11.25,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-125"
+  },
+  {
+    "loan_id": "FG-LOAN-134",
+    "loan_type": "EDUCATION",
+    "principal_amount": 1500000,
+    "currency": "INR",
+    "interest_rate": 9.0,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-132"
+  },
+  {
+    "loan_id": "FG-LOAN-135",
+    "loan_type": "BUSINESS",
+    "principal_amount": 1800000,
+    "currency": "INR",
+    "interest_rate": 14.5,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-139"
+  },
+  {
+    "loan_id": "FG-LOAN-136",
+    "loan_type": "PERSONAL",
+    "principal_amount": 150000,
+    "currency": "INR",
+    "interest_rate": 10.5,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-146"
+  },
+  {
+    "loan_id": "FG-LOAN-137",
+    "loan_type": "HOME",
+    "principal_amount": 5000000,
+    "currency": "INR",
+    "interest_rate": 9.1,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-153"
+  },
+  {
+    "loan_id": "FG-LOAN-138",
+    "loan_type": "VEHICLE",
+    "principal_amount": 650000,
+    "currency": "INR",
+    "interest_rate": 11.25,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-160"
+  },
+  {
+    "loan_id": "FG-LOAN-139",
+    "loan_type": "EDUCATION",
+    "principal_amount": 1500000,
+    "currency": "INR",
+    "interest_rate": 9.0,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-167"
+  },
+  {
+    "loan_id": "FG-LOAN-140",
+    "loan_type": "BUSINESS",
+    "principal_amount": 1800000,
+    "currency": "INR",
+    "interest_rate": 14.5,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-174"
+  },
+  {
+    "loan_id": "FG-LOAN-141",
+    "loan_type": "PERSONAL",
+    "principal_amount": 150000,
+    "currency": "INR",
+    "interest_rate": 10.5,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-181"
+  },
+  {
+    "loan_id": "FG-LOAN-142",
+    "loan_type": "HOME",
+    "principal_amount": 5000000,
+    "currency": "INR",
+    "interest_rate": 9.1,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-188"
+  },
+  {
+    "loan_id": "FG-LOAN-143",
+    "loan_type": "VEHICLE",
+    "principal_amount": 650000,
+    "currency": "INR",
+    "interest_rate": 11.25,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-195"
+  },
+  {
+    "loan_id": "FG-LOAN-144",
+    "loan_type": "EDUCATION",
+    "principal_amount": 1500000,
+    "currency": "INR",
+    "interest_rate": 9.0,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-102"
+  },
+  {
+    "loan_id": "FG-LOAN-145",
+    "loan_type": "BUSINESS",
+    "principal_amount": 1800000,
+    "currency": "INR",
+    "interest_rate": 14.5,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-109"
+  },
+  {
+    "loan_id": "FG-LOAN-146",
+    "loan_type": "PERSONAL",
+    "principal_amount": 150000,
+    "currency": "INR",
+    "interest_rate": 10.5,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-116"
+  },
+  {
+    "loan_id": "FG-LOAN-147",
+    "loan_type": "HOME",
+    "principal_amount": 5000000,
+    "currency": "INR",
+    "interest_rate": 9.1,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-123"
+  },
+  {
+    "loan_id": "FG-LOAN-148",
+    "loan_type": "VEHICLE",
+    "principal_amount": 650000,
+    "currency": "INR",
+    "interest_rate": 11.25,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-130"
+  },
+  {
+    "loan_id": "FG-LOAN-149",
+    "loan_type": "EDUCATION",
+    "principal_amount": 1500000,
+    "currency": "INR",
+    "interest_rate": 9.0,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-137"
+  },
+  {
+    "loan_id": "FG-LOAN-150",
+    "loan_type": "BUSINESS",
+    "principal_amount": 1800000,
+    "currency": "INR",
+    "interest_rate": 14.5,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-144"
+  },
+  {
+    "loan_id": "FG-LOAN-151",
+    "loan_type": "PERSONAL",
+    "principal_amount": 150000,
+    "currency": "INR",
+    "interest_rate": 10.5,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-151"
+  },
+  {
+    "loan_id": "FG-LOAN-152",
+    "loan_type": "HOME",
+    "principal_amount": 5000000,
+    "currency": "INR",
+    "interest_rate": 9.1,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-158"
+  },
+  {
+    "loan_id": "FG-LOAN-153",
+    "loan_type": "VEHICLE",
+    "principal_amount": 650000,
+    "currency": "INR",
+    "interest_rate": 11.25,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-165"
+  },
+  {
+    "loan_id": "FG-LOAN-154",
+    "loan_type": "EDUCATION",
+    "principal_amount": 1500000,
+    "currency": "INR",
+    "interest_rate": 9.0,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-172"
+  },
+  {
+    "loan_id": "FG-LOAN-155",
+    "loan_type": "BUSINESS",
+    "principal_amount": 1800000,
+    "currency": "INR",
+    "interest_rate": 14.5,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-179"
+  },
+  {
+    "loan_id": "FG-LOAN-156",
+    "loan_type": "PERSONAL",
+    "principal_amount": 150000,
+    "currency": "INR",
+    "interest_rate": 10.5,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-186"
+  },
+  {
+    "loan_id": "FG-LOAN-157",
+    "loan_type": "HOME",
+    "principal_amount": 5000000,
+    "currency": "INR",
+    "interest_rate": 9.1,
+    "status": "ACTIVE",
+    "customer_id": "FG-CUST-193"
+  },
+  {
+    "loan_id": "FG-LOAN-158",
+    "loan_type": "VEHICLE",
+    "principal_amount": 650000,
+    "currency": "INR",
+    "interest_rate": 11.25,
+    "status": "PENDING",
+    "customer_id": "FG-CUST-200"
+  },
+  {
+    "loan_id": "FG-LOAN-159",
+    "loan_type": "EDUCATION",
+    "principal_amount": 1500000,
+    "currency": "INR",
+    "interest_rate": 9.0,
+    "status": "DEFAULTED",
+    "customer_id": "FG-CUST-107"
+  },
+  {
+    "loan_id": "FG-LOAN-160",
+    "loan_type": "BUSINESS",
+    "principal_amount": 1800000,
+    "currency": "INR",
+    "interest_rate": 14.5,
+    "status": "CLOSED",
+    "customer_id": "FG-CUST-114"
+  }
+]
