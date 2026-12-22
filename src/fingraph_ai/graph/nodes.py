@@ -3,18 +3,29 @@ from typing import Any
 
 from neo4j import Driver
 
+from fingraph_ai.graph.config import ENTITY_CONFIG
+
 
 def create_node(
     driver: Driver,
-    label: str,
+    entity_type: str,
     properties: dict[str, Any],
-    id_property: str,
 ) -> None:
     """
-    Create or update a graph node using MERGE.
+    Create or update a banking entity node.
     """
 
-    if not properties.get(id_property):
+    config = ENTITY_CONFIG.get(entity_type.lower())
+
+    if config is None:
+        raise ValueError(f"Unsupported entity type: {entity_type}")
+
+    label = config["label"]
+    id_property = config["id_property"]
+
+    node_id = properties.get(id_property)
+
+    if not node_id:
         raise ValueError(f"Missing required property: {id_property}")
 
     query = f"""
@@ -25,6 +36,6 @@ def create_node(
     with driver.session() as session:
         session.run(
             query,
-            node_id=properties[id_property],
+            node_id=node_id,
             properties=properties,
         )

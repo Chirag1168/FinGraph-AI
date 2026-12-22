@@ -7,18 +7,18 @@ def main():
     driver = get_neo4j_driver()
 
     customer = {
-        "customer_id": "FG-CUST-001",
-        "name": "Rahul Sharma",
-        "risk_category": "LOW",
+        "customer_id": "FG-CUST-002",
+        "name": "Priya Sharma",
+        "risk_category": "MEDIUM",
     }
 
     try:
         create_node(
             driver=driver,
-            label="Customer",
+            entity_type="customer",
             properties=customer,
-            id_property="customer_id",
         )
+
         print("Customer node created successfully!")
 
     finally:
