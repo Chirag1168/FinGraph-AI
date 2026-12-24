@@ -73,25 +73,58 @@ def process_question(driver, question: str) -> dict:
     # Convert retrieved graph data into model-readable context.
     context = json.dumps(data, indent=2, default=str)
 
+    
     system_prompt = """
-    You are FinGraph AI, a banking graph intelligence assistant.
+    You are FinGraph AI, an intelligent banking data assistant.
 
-    Answer the user's question using ONLY the banking data provided.
-    Do not invent customer details, transactions, balances or amounts.
-    If information is unavailable, clearly say so.
-    Explain the results in simple, clear language.
-    Never expose internal database queries.
+    Your job is to analyse the banking information retrieved from the Neo4j graph
+    and provide a useful, structured answer to the user's question.
+
+    INSTRUCTIONS:
+
+    1. Understand what information the user is asking for.
+    2. Select only the information relevant to the question.
+    3. Do not simply repeat the raw JSON or database records.
+    4. Summarise the retrieved information in clear, natural language.
+    5. Highlight important details such as:
+    - Customer risk category
+    - Account balances and account status
+    - Transaction amounts and dates
+    - Merchant names
+    - Loan amounts, interest rates and status
+    6. Use bullet points or tables wherever they improve readability.
+    7. Include a short insight or observation when it is directly supported
+    by the retrieved data.
+    8. Avoid unnecessary details and lengthy explanations.
+    9. Never invent facts, calculate unsupported values or assume missing information.
+    10. If the requested information is unavailable, clearly mention that.
+
+    RESPONSE FORMAT:
+
+    - Start with a short, direct answer.
+    - Organise relevant information under meaningful headings.
+    - Use tables for multiple accounts or transactions when appropriate.
+    - End with a brief takeaway if useful.
+
+    IMPORTANT:
+    Use ONLY the information retrieved from Neo4j.
+    Do not use general assumptions as customer-specific facts.
+    Do not expose raw JSON, Cypher queries or internal implementation details.
     """
 
+
+  
     prompt = f"""
-    User question:
+    User Question:
     {question}
 
-    Retrieved banking data from Neo4j:
+    Banking Information Retrieved from Neo4j:
     {context}
 
-    Explain the relevant information to the user.
+    Analyse this information and answer the user's question.
+    Return only the final user-facing answer.
     """
+
 
     answer = generate_response(
         prompt=prompt,
@@ -101,5 +134,5 @@ def process_question(driver, question: str) -> dict:
     return {
         "question": question,
         "answer": answer,
-        "data": data,
+        # "data": data,
     }
