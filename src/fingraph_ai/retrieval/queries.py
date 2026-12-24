@@ -127,7 +127,7 @@ def get_account_transactions(
     OPTIONAL MATCH (t)-[:PAID_TO]->(m:Merchant)
 
     WITH t, m
-    ORDER BY t.transaction_date DESC
+    ORDER BY t.timestamp DESC
 
     RETURN
         properties(t) AS transaction,
